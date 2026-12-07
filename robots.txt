@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eduardo-floresmtz.github.io/sitemap.xml
